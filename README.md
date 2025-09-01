@@ -11,10 +11,10 @@ mise install expert@nightly
 
 Refer to the [expert docs](https://github.com/elixir-lang/expert/blob/main/pages/installation.md) for usage instructions.
 
-Update to the latest nightly (should work but untested):
+Update to the latest nightly:
 
 ```
-mise upgrade expert@nightly
+mise install expert --force
 ```
 
 ## Development
